@@ -1,5 +1,5 @@
 # Ứng dụng học máy và GIS trong phân tích, phân loại mức độ ưu tiên quản lý rừng tại Nghệ An và Lâm Đồng (REDD+)
----
+
 ## 1. Tổng quan đề tài
 
 Đề tài xây dựng một quy trình khép kín gồm **4 tầng** kết hợp **Học máy (Machine Learning)**, **Thống kê không gian GIS**, **Kho dữ liệu PostgreSQL (Star Schema)**, **Bản đồ chuyên đề ArcMap 10.4.1** và **Dashboard tương tác Power BI** nhằm phân loại mức độ ưu tiên quản lý rừng (`High / Medium / Low`), nhận diện cụm điểm nóng không gian và xếp hạng tiểu khu trọng điểm trên bộ dữ liệu kiểm kê **REDD+** tại hai tỉnh **Nghệ An** (Kỳ Sơn, Tương Dương) và **Lâm Đồng** (Lạc Dương, Di Linh).
